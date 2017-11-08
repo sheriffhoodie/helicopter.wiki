@@ -29,7 +29,7 @@ The main entry file will hold all logic for gameplay, leaving the canvas structu
 separate HTML and CSS files. 
 
 ## Wireframes
-
+![wireframe](https://github.com/sheriffhoodie/helicopter/blob/master/images/New_JS_mockup.png)
 
 ## Implementation Timeline 
 
